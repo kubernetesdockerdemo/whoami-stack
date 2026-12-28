@@ -4,4 +4,4 @@ services:
     ports:
       - "8080:80"
     environment:
-      WHOAMI_NAME: version-1
+      WHOAMI_NAME: version-2
